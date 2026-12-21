@@ -172,7 +172,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceDestination(getInstanceDestinationOptions *GetInstanceDestinationOptions)`, func() {
 			getInstanceDestinationOptions := &secretsmanagerinstancemanagementv2.GetInstanceDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			ibmCloudDatabaseDestination, response, err := secretsManagerInstanceManagementService.GetInstanceDestination(getInstanceDestinationOptions)
@@ -196,7 +196,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceDestinationOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				DestinationPatch: destinationPatchModelAsPatch,
 			}
 
@@ -249,7 +249,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceHsmDestination(getInstanceHsmDestinationOptions *GetInstanceHsmDestinationOptions)`, func() {
 			getInstanceHsmDestinationOptions := &secretsmanagerinstancemanagementv2.GetInstanceHsmDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			hsmDestination, response, err := secretsManagerInstanceManagementService.GetInstanceHsmDestination(getInstanceHsmDestinationOptions)
@@ -273,7 +273,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceHsmDestinationOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceHsmDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				HsmDestinationPatch: hsmDestinationPatchModelAsPatch,
 			}
 
@@ -291,7 +291,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetHsmDestinationHealthSnapshot(getHsmDestinationHealthSnapshotOptions *GetHsmDestinationHealthSnapshotOptions)`, func() {
 			getHsmDestinationHealthSnapshotOptions := &secretsmanagerinstancemanagementv2.GetHsmDestinationHealthSnapshotOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			destinationHealthSnapshot, response, err := secretsManagerInstanceManagementService.GetHsmDestinationHealthSnapshot(getHsmDestinationHealthSnapshotOptions)
@@ -308,7 +308,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`RunHsmDestinationHealthCheck(runHsmDestinationHealthCheckOptions *RunHsmDestinationHealthCheckOptions)`, func() {
 			runHsmDestinationHealthCheckOptions := &secretsmanagerinstancemanagementv2.RunHsmDestinationHealthCheckOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			asyncHealthCheckAckResponse, response, err := secretsManagerInstanceManagementService.RunHsmDestinationHealthCheck(runHsmDestinationHealthCheckOptions)
@@ -325,7 +325,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ApplyHsmDestination(applyHsmDestinationOptions *ApplyHsmDestinationOptions)`, func() {
 			applyHsmDestinationOptions := &secretsmanagerinstancemanagementv2.ApplyHsmDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			asyncHealthAckResponse, response, err := secretsManagerInstanceManagementService.ApplyHsmDestination(applyHsmDestinationOptions)
@@ -342,7 +342,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ListInstanceHsmDestinationHaGroups(listInstanceHsmDestinationHaGroupsOptions *ListInstanceHsmDestinationHaGroupsOptions)`, func() {
 			listInstanceHsmDestinationHaGroupsOptions := &secretsmanagerinstancemanagementv2.ListInstanceHsmDestinationHaGroupsOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			hsmhaGroupCollection, response, err := secretsManagerInstanceManagementService.ListInstanceHsmDestinationHaGroups(listInstanceHsmDestinationHaGroupsOptions)
@@ -359,7 +359,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`CreateInstanceHsmDestinationHaGroup(createInstanceHsmDestinationHaGroupOptions *CreateInstanceHsmDestinationHaGroupOptions)`, func() {
 			createInstanceHsmDestinationHaGroupOptions := &secretsmanagerinstancemanagementv2.CreateInstanceHsmDestinationHaGroupOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				Name: core.StringPtr("production-ha-group"),
 				GroupLabel: core.StringPtr("prod_ha_group"),
 				GroupSerial: core.StringPtr("11323465009866"),
@@ -381,7 +381,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceHsmDestinationHaGroup(getInstanceHsmDestinationHaGroupOptions *GetInstanceHsmDestinationHaGroupOptions)`, func() {
 			getInstanceHsmDestinationHaGroupOptions := &secretsmanagerinstancemanagementv2.GetInstanceHsmDestinationHaGroupOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				HaGroupID: core.StringPtr("ee52ebb6-1728-4580-8ede-13f6504e3ae0"),
 			}
 
@@ -407,7 +407,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceHsmDestinationHaGroupOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceHsmDestinationHaGroupOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				HaGroupID: core.StringPtr("ee52ebb6-1728-4580-8ede-13f6504e3ae0"),
 				HSMHAGroupPatch: hsmhaGroupPatchModelAsPatch,
 			}
@@ -426,7 +426,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ListInstanceHsmDestinationPaths(listInstanceHsmDestinationPathsOptions *ListInstanceHsmDestinationPathsOptions)`, func() {
 			listInstanceHsmDestinationPathsOptions := &secretsmanagerinstancemanagementv2.ListInstanceHsmDestinationPathsOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			pathCollection, response, err := secretsManagerInstanceManagementService.ListInstanceHsmDestinationPaths(listInstanceHsmDestinationPathsOptions)
@@ -443,7 +443,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`CreateInstanceHsmDestinationPath(createInstanceHsmDestinationPathOptions *CreateInstanceHsmDestinationPathOptions)`, func() {
 			createInstanceHsmDestinationPathOptions := &secretsmanagerinstancemanagementv2.CreateInstanceHsmDestinationPathOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				Name: core.StringPtr("hsm-node-1"),
 				Crn: core.StringPtr("crn:v1:staging:public:databases-for-postgresql:us-south:a/791f5fb10986423e97aa8512f18b7e65:11111111-0000-4000-8000-111111111111::"),
 				Description: core.StringPtr("testString"),
@@ -463,7 +463,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceHsmDestinationPath(getInstanceHsmDestinationPathOptions *GetInstanceHsmDestinationPathOptions)`, func() {
 			getInstanceHsmDestinationPathOptions := &secretsmanagerinstancemanagementv2.GetInstanceHsmDestinationPathOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -488,7 +488,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceHsmDestinationPathOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceHsmDestinationPathOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 				PathPatch: pathPatchModelAsPatch,
 			}
@@ -507,7 +507,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`CreatePathBuild(createPathBuildOptions *CreatePathBuildOptions)`, func() {
 			createPathBuildOptions := &secretsmanagerinstancemanagementv2.CreatePathBuildOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -525,7 +525,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetPathVpeStatus(getPathVpeStatusOptions *GetPathVpeStatusOptions)`, func() {
 			getPathVpeStatusOptions := &secretsmanagerinstancemanagementv2.GetPathVpeStatusOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -543,7 +543,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ResetHsmDestinationPath(resetHsmDestinationPathOptions *ResetHsmDestinationPathOptions)`, func() {
 			resetHsmDestinationPathOptions := &secretsmanagerinstancemanagementv2.ResetHsmDestinationPathOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -561,7 +561,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ListInstanceHsmDestinationPathServerCas(listInstanceHsmDestinationPathServerCasOptions *ListInstanceHsmDestinationPathServerCasOptions)`, func() {
 			listInstanceHsmDestinationPathServerCasOptions := &secretsmanagerinstancemanagementv2.ListInstanceHsmDestinationPathServerCasOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -579,7 +579,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`CreateInstanceHsmDestinationPathServerCa(createInstanceHsmDestinationPathServerCaOptions *CreateInstanceHsmDestinationPathServerCaOptions)`, func() {
 			createInstanceHsmDestinationPathServerCaOptions := &secretsmanagerinstancemanagementv2.CreateInstanceHsmDestinationPathServerCaOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 				Name: core.StringPtr("HSM1_Server_CA"),
 				Certificate: core.StringPtr("-----BEGIN CERTIFICATE-----\nMIIDXTCCAkWg...\n-----END CERTIFICATE-----"),
@@ -600,7 +600,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceHsmDestinationPathServerCa(getInstanceHsmDestinationPathServerCaOptions *GetInstanceHsmDestinationPathServerCaOptions)`, func() {
 			getInstanceHsmDestinationPathServerCaOptions := &secretsmanagerinstancemanagementv2.GetInstanceHsmDestinationPathServerCaOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 				ServerCaID: core.StringPtr("5d1f3c2e-8a4b-4c6d-9e7f-0a1b2c3d4e5f"),
 			}
@@ -627,7 +627,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceHsmDestinationPathServerCaOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceHsmDestinationPathServerCaOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 				ServerCaID: core.StringPtr("5d1f3c2e-8a4b-4c6d-9e7f-0a1b2c3d4e5f"),
 				ServerCaPatch: serverCaPatchModelAsPatch,
@@ -647,7 +647,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`ListInstanceHsmDestinationClientCertificates(listInstanceHsmDestinationClientCertificatesOptions *ListInstanceHsmDestinationClientCertificatesOptions)`, func() {
 			listInstanceHsmDestinationClientCertificatesOptions := &secretsmanagerinstancemanagementv2.ListInstanceHsmDestinationClientCertificatesOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			clientCertificateCollection, response, err := secretsManagerInstanceManagementService.ListInstanceHsmDestinationClientCertificates(listInstanceHsmDestinationClientCertificatesOptions)
@@ -664,7 +664,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`CreateInstanceHsmDestinationClientCertificate(createInstanceHsmDestinationClientCertificateOptions *CreateInstanceHsmDestinationClientCertificateOptions)`, func() {
 			createInstanceHsmDestinationClientCertificateOptions := &secretsmanagerinstancemanagementv2.CreateInstanceHsmDestinationClientCertificateOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				Name: core.StringPtr("hsm-client-cert-prod"),
 				Description: core.StringPtr("testString"),
 			}
@@ -683,7 +683,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`GetInstanceHsmDestinationClientCertificate(getInstanceHsmDestinationClientCertificateOptions *GetInstanceHsmDestinationClientCertificateOptions)`, func() {
 			getInstanceHsmDestinationClientCertificateOptions := &secretsmanagerinstancemanagementv2.GetInstanceHsmDestinationClientCertificateOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				CertID: core.StringPtr("7c9e6679-7425-40de-944b-e07fc1f90ae7"),
 			}
 
@@ -710,7 +710,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 
 			updateInstanceHsmDestinationClientCertificateOptions := &secretsmanagerinstancemanagementv2.UpdateInstanceHsmDestinationClientCertificateOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				CertID: core.StringPtr("7c9e6679-7425-40de-944b-e07fc1f90ae7"),
 				ClientCertificatePatch: clientCertificatePatchModelAsPatch,
 			}
@@ -744,7 +744,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceDestination(deleteInstanceDestinationOptions *DeleteInstanceDestinationOptions)`, func() {
 			deleteInstanceDestinationOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			ibmCloudDatabaseDestination, response, err := secretsManagerInstanceManagementService.DeleteInstanceDestination(deleteInstanceDestinationOptions)
@@ -761,7 +761,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceHsmDestination(deleteInstanceHsmDestinationOptions *DeleteInstanceHsmDestinationOptions)`, func() {
 			deleteInstanceHsmDestinationOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceHsmDestinationOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 			}
 
 			asyncDeleteResponse, response, err := secretsManagerInstanceManagementService.DeleteInstanceHsmDestination(deleteInstanceHsmDestinationOptions)
@@ -778,7 +778,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceHsmDestinationHaGroup(deleteInstanceHsmDestinationHaGroupOptions *DeleteInstanceHsmDestinationHaGroupOptions)`, func() {
 			deleteInstanceHsmDestinationHaGroupOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceHsmDestinationHaGroupOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				HaGroupID: core.StringPtr("ee52ebb6-1728-4580-8ede-13f6504e3ae0"),
 			}
 
@@ -795,7 +795,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceHsmDestinationPath(deleteInstanceHsmDestinationPathOptions *DeleteInstanceHsmDestinationPathOptions)`, func() {
 			deleteInstanceHsmDestinationPathOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceHsmDestinationPathOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 			}
 
@@ -813,7 +813,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceHsmDestinationPathServerCa(deleteInstanceHsmDestinationPathServerCaOptions *DeleteInstanceHsmDestinationPathServerCaOptions)`, func() {
 			deleteInstanceHsmDestinationPathServerCaOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceHsmDestinationPathServerCaOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				PathID: core.StringPtr("fa3d1234-0000-0000-0000-000000000001"),
 				ServerCaID: core.StringPtr("5d1f3c2e-8a4b-4c6d-9e7f-0a1b2c3d4e5f"),
 			}
@@ -831,7 +831,7 @@ var _ = Describe(`SecretsManagerInstanceManagementV2 Integration Tests`, func() 
 		It(`DeleteInstanceHsmDestinationClientCertificate(deleteInstanceHsmDestinationClientCertificateOptions *DeleteInstanceHsmDestinationClientCertificateOptions)`, func() {
 			deleteInstanceHsmDestinationClientCertificateOptions := &secretsmanagerinstancemanagementv2.DeleteInstanceHsmDestinationClientCertificateOptions{
 				InstanceID: core.StringPtr("fe5c5c27-3e44-474a-9484-55892e12d6d1"),
-				DestinationID: core.StringPtr("f2038aa8-6d3e-4591-936b-dabbad8b2d31"),
+				DestinationID: core.StringPtr("4a79ef45-56c9-49c5-a127-8f7085691788"),
 				CertID: core.StringPtr("7c9e6679-7425-40de-944b-e07fc1f90ae7"),
 			}
 

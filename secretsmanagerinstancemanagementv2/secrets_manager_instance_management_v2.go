@@ -15,7 +15,7 @@
  */
 
 /*
- * IBM OpenAPI SDK Code Generator Version: 3.117.3-3e91ab11-20261028-182643
+ * IBM OpenAPI SDK Code Generator Version: 3.118.0-a7333385-20261210-180429
  */
 
 // Package secretsmanagerinstancemanagementv2 : Operations and models for the SecretsManagerInstanceManagementV2 service
