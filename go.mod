@@ -6,7 +6,7 @@ replace github.com/IBM/secrets-manager-management-go-sdk/v2/common => ./common
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.5
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.28.2
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.47.4
 )
